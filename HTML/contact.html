@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="../CSS/lvtstyle.css">
+</head>
+<body>
+    <main>
+        <!--header part-->
+        <header>
+            <div id="logo"><img src="../IMAGES/logo.png" alt="LVT Logo"></div>
+            <div id="compName">Los Vestido's Tattoos</div>
+        </header>
+        <!--navigation part-->
+        <nav>
+            <div><a href="../index.html">Home</a></div>
+            <div><a href="gallery.html">Gallery</a></div>
+            <div id="active"><a href="contact.html">Contact</a></div>
+        </nav>
+        <!--article part-->
+        <article id="contactArt">
+            <form action="../index.html">
+                <label> Name : </label>
+                <input type="text" pattern="[a-zA-Z]+">
+                <label> Phone : </label>
+                <input type="text" pattern="[0-9]{10}">
+                <label> Email : </label>
+                <input type="email">
+                <label> Username : </label>
+                <input type="text">
+                <label> Password : </label>
+                <input type="password">
+                <label> What is your enquiry regarding?  </label>
+                <select>
+                        <option value="Pricing">Pricing</option>
+                        <option value="Booking">Booking</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                        <option value="Aftercare Services">Aftercare Services</option>
+                        <option value="Products">Products</option>
+                </select>
+    
+                <label>How did you hear about us?</label>
+                <div>
+                    <input type="checkbox" value="Google"> Google
+                    <input type="checkbox" value="Friends"> Friends
+                    <input type="checkbox" value="Other"> Other
+                </div>
+    
+                <label>Do you want to sign up to our newsletter?</label>
+                <div>
+                    <input type="radio" name="signup" value="Yes"> Yes
+                    <input type="radio" name="signup" value="No"> No
+                </div>
+    
+                <input type="submit" value="Submit">
+            </form>
+            <table>
+                <tr>
+                    <th class="oddTitle">Name : </th>
+                    <td class="odd">Jason Stevens</td>
+                </tr>
+                <tr>
+                    <th class="evenTitle">Email : </th>
+                    <td class="even">j.stevens@lvtattoos.com</td>
+                </tr>
+                <tr>
+                    <th class="oddTitle">Mobile : </th>
+                    <td id="phoneNo">0444 442 224</td>
+                </tr>
+                <tr>
+                    <th class="evenTitle">Address : </th>
+                    <td class="even">123 Fake St, Brisbane, QLD, 4003</td>
+                </tr>
+            </table>
+
+        </article>
+        <!--footer part-->
+        <footer>
+            <div id="upperfoot">
+                <a href="https://www.facebook.com/" target="_blank"><img src="../IMAGES/fb-logo.png" alt="Facebook Logo"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="../IMAGES/inst-logo.png" alt="Instagram Logo"></a>
+                <a href="https://www.twitter.com/" target="_blank"><img src="../IMAGES/X-logo.png" alt="Twitter/X Logo"></a>
+            </div>
+            <div id="lowerfoot">&copy;Andrew Pearce 2023</div>
+        </footer>
+    </main>
+</body>
+</html>

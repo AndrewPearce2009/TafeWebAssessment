@@ -1,0 +1,171 @@
+/*css reset*/
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+h1{
+    font-size: 2em;
+}
+h2{
+    font-size: 1.8em;
+}
+h3{
+    font-size: 1.6em;
+}
+/*main styling*/
+main{
+    width: 80%;
+    height: 1200px;
+    margin: 0 auto;
+    background-color: rgb(100, 160, 44);
+}
+/*header styling*/
+header{
+    width: 100%;
+    height: 20%;
+    background-color:rgb(114, 71, 14);
+    display: grid;
+    grid-template-columns: 20% 70%;
+    grid-template-rows: 90%;
+    justify-content: space-evenly;
+    align-content: center;
+    background-image: url(../IMAGES/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#logo>img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+#compName{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 4em;
+    color: rgb(241, 234, 234);
+    text-shadow: 4px 4px #000000;
+    text-align: center;
+}
+/*navigation styling*/
+nav{
+    width: 100%;
+    height: 5%;
+    background-color: rgb(158, 163, 163);
+    display: flex;
+}
+nav>div{
+    flex-grow: 1;/*Acting as a child of navigation box*/
+    border-right: 1px solid rgb(255, 255, 255);
+    display: flex;/*Acting as a parent of <a> tag*/
+    justify-content: center;
+    align-items: center;
+}
+nav>div:hover,#active{
+    background-color: rgb(101, 102, 102);
+    font-size: 20px;
+}
+/*article styling*/
+article{
+    width: 100%;
+    height: 67%;
+    background-color: rgb(0, 0, 0);
+}
+/*index page article styling*/
+#homeArt{
+    display: grid;
+    grid-template-columns: 40% 50%;
+    grid-template-rows: 80%;
+    justify-content: space-evenly;
+    align-content: center;
+}
+#homeArt>section>img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/*gallery page article styling*/
+#galleryArt{
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+    grid-template-rows: 40% 10% 20%;
+    justify-content: center;
+    align-content: space-evenly;
+}
+#galleryArt>section>img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+#galleryArt>Section>h3{
+    text-align: center;
+}
+/*contact page article styling*/
+#contactArt{
+    display: grid;
+    grid-template-columns: 70%;
+    grid-template-rows: 60% 30%;
+    justify-content: center;
+    align-content: space-evenly;
+}
+table,td,th{
+    border: 1px solid rgb(255, 255, 255);
+}
+table{
+    width: 60%;
+    justify-self: center;
+    text-align: center;
+}
+#contactArt>form{
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(9,8%);
+    align-content: space-between;
+}
+input[type=submit]{
+    width: 50%;
+    grid-column-start: 2;
+    justify-self: end;
+    background-color: rgb(158, 163, 163);
+    color: white;
+}
+input,select,optgroup,option{
+    color:rgb(0, 0, 0);
+}
+
+/*Site map styling*/
+#siteMapArt{
+    display: grid;
+    grid-template-columns: 40% 40%;
+    grid-template-rows: 70%;
+    justify-content: center;
+    align-content: space-evenly;
+}
+/*footer styling*/
+footer{
+    width: 100%;
+    height: 8%;
+    background-color: rgb(158, 163, 163);
+}
+#upperfoot{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+}
+#upperfoot>a,#upperfoot>a>img{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+#lowerfoot{
+    width: 100%;
+    height: 30%;
+    text-align: center;
+    font-size: 0.8em;
+}
+#lowerfoot>a{
+    font-size: 1em;
+}
